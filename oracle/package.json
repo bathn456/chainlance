@@ -1,0 +1,15 @@
+{
+  "name": "freelance-oracle",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Oracle Service for FreelanceEscrow smart contract",
+  "main": "oracle.js",
+  "scripts": {
+    "start": "node oracle.js",
+    "dev": "node --watch oracle.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.4"
+  }
+}
